@@ -241,6 +241,19 @@ window.RANELID_GALLERY_ITEMS = [
     "embedUrl": "https://www.facebook.com/100044187198400/posts/1693151288834428/"
   },
   {
+    "id": "yt-yvette-eklund-if-i-bought-you-a-car",
+    "type": "youtube",
+    "category": "media",
+    "badge": "Musikvideo · Yvette Eklund Band",
+    "location": "YouTube · Musikvideo",
+    "year": "2020",
+    "title": "Yvette Eklund Band – If I Bought You A Car (med Björn Ranelid)",
+    "description": "Musikvideo till Yvette Eklund Bands låt »If I Bought You A Car« (2020) där Björn Ranelid gästspelar.",
+    "videoId": "bugb0vQrzhM",
+    "thumbnail": "https://i.ytimg.com/vi/bugb0vQrzhM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=bugb0vQrzhM"
+  },
+  {
     "id": "yt-bibliotek-uppsala-del1",
     "type": "youtube",
     "category": "sprak",
