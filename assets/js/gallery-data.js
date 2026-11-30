@@ -4,6 +4,19 @@
 
 window.RANELID_GALLERY_ITEMS = [
   {
+    "id": "vid-halsning-kungaparet-2026",
+    "type": "local-video",
+    "category": "liv",
+    "badge": "Eget videoklipp · 30 april 2026",
+    "location": "Arbetsrummet & Galleriet",
+    "year": "30 april 2026",
+    "title": "Födelsedags- och guldbröllopshälsning till Kung Carl XVI Gustaf och Drottning Silvia",
+    "description": "Björn Ranelids personliga och poetiska videohälsning till kungens 80-årsdag den 30 april 2026 och kungaparets guldbröllop – samma år som Björn och Margareta firar femtio år tillsammans.",
+    "src": "assets/media/videos/IMG_2951.mp4",
+    "poster": "assets/media/videos/IMG_2951_poster.jpg",
+    "featured": true
+  },
+  {
     "id": "vid-arbetsrum",
     "type": "local-video",
     "category": "konst",
@@ -90,6 +103,32 @@ window.RANELID_GALLERY_ITEMS = [
     "thumbnail": "assets/media/photos/idrottsgalan-2009.png",
     "url": "https://vimeo.com/85514496",
     "featured": true
+  },
+  {
+    "id": "fb-immanuelskyrkan-jonkoping-2026",
+    "type": "facebook-video",
+    "category": "media",
+    "badge": "Immanuelskyrkan · Facebook Reel",
+    "location": "Immanuelskyrkan, Jönköping",
+    "year": "19 sep 2026",
+    "quote": "»För kärlekens skull – en kväll med Björn Ranelid, ord och musik«",
+    "title": "För kärlekens skull – Ord och musik i Immanuelskyrkan, Jönköping",
+    "description": "Stämningsfullt klipp från kvällen med Björn Ranelid, Jönköpings Storband och Victoria Allard i Immanuelskyrkan den 19 september 2026.",
+    "url": "https://www.facebook.com/share/v/1A7t6VsZyB/?mibextid=wwXIfr",
+    "embedUrl": "https://www.facebook.com/reel/942541718544750/"
+  },
+  {
+    "id": "fb-framgangspodden-mobbning-tro",
+    "type": "facebook-video",
+    "category": "media",
+    "badge": "Framgångspodden · Facebook Reel",
+    "location": "Alexander Pärleros / Framgångspodden",
+    "year": "Facebook Reel",
+    "quote": "»Från mobbning till mening och tro – Björn Ranelid i Framgångspodden«",
+    "title": "Från mobbning till mening och tro – Björn Ranelid i Framgångspodden",
+    "description": "Björn Ranelid i ett starkt och personligt samtal med Alexander Pärleros i Framgångspodden om mobbning, livsmening, kärlek och tro.",
+    "url": "https://www.facebook.com/share/v/1AGL33kyqm/?mibextid=wwXIfr",
+    "embedUrl": "https://www.facebook.com/reel/4656821837880978/"
   },
   {
     "id": "fb-svt-lars-lerin",
@@ -200,6 +239,19 @@ window.RANELID_GALLERY_ITEMS = [
     "description": "Björn Ranelid berättar på Facebook om den historiska SVT-intervjun med Ulf Lundell på Djurgårdsvarvet i september 1995.",
     "url": "https://www.facebook.com/share/p/19S3fFH6bU/?mibextid=wwXIfr",
     "embedUrl": "https://www.facebook.com/100044187198400/posts/1693151288834428/"
+  },
+  {
+    "id": "yt-bibliotek-uppsala-del1",
+    "type": "youtube",
+    "category": "sprak",
+    "badge": "Upplitt · Bibliotek Uppsala",
+    "location": "Bibliotek Uppsala",
+    "year": "Författarbesök",
+    "title": "Björn Ranelid på Bibliotek Uppsala med Låt solen lysa över alla barn (Del 1)",
+    "description": "Författarbesök och samtal på Bibliotek Uppsala där Björn Ranelid berättar om romanen Låt solen lysa över alla barn och sitt författarskap.",
+    "videoId": "ic9CrJp3QCg",
+    "thumbnail": "https://i.ytimg.com/vi/ic9CrJp3QCg/hqdefault.jpg",
+    "url": "https://youtu.be/ic9CrJp3QCg"
   },
   {
     "id": "yt-malou-lindqvist-donner",
@@ -339,6 +391,30 @@ window.RANELID_GALLERY_ITEMS = [
     "description": "»Ingen människa bestämmer var och när hon skall födas och vem som skall vara hennes fader och moder.« Läs Björn Ranelids uppmärksammade öppna brev i Dagens Nyheter i sin helhet.",
     "story": "Ingen människa bestämmer var och när hon skall födas och vem som skall vara hennes fader och moder. Det skriver författaren Björn Ranelid inför söndagens val i ett öppet brev till Sverigedemokraternas ledare Jimmie Åkesson.\n\nBäste Jimmie Åkesson.\n\nMitt brev till dig bär ett frimärke som har fredliga taggar och det är en flygande matta som färdas över alla gränser på jorden.\n\nJag söker inte strid och jag har aldrig mött dig öga mot öga, men jag tänker och känner att jag måste skriva dessa ord till dig och dina fränder.\n\nMänniskans kärlek till sin nästa är världens starkaste kraftverk, men den saknar all farlig strålning. Detta kan ingen politiker stänga eller släcka ner.\n\nRädsla, mänskliga misstag och övergivenhet kan leda till en härdsmälta. Vad är du rädd för hos din medmänniska och hur långt når din kärlek bortom din hustru och ditt barn?\n\nDitt hår är svartare än natten och du kunde ha varit turk, kurd eller rom. En liten pojke står på tå i din kropp och ni ser gemensamt på världen i rädsla och oro.\n\nDina ögon är inte ljusblå som mina och ditt förnamn är tusenmila bort från fornsvenska ätter och bondelängder.\n\nVåra namn säger mer om oss som individer än vad många människor tycks tro. När jag dröjer vid ditt så tänker jag på Amerika. Dina föräldrar levde och bodde i en liten socken i Skåne och det fanns ingen trängsel bland knappt två tusen invånare.\n\nJimmie används ofta som ett smeknamn för James i Amerika och det härstammar från hebreiska Jakob och betyder ”han må skydda”. Ingen svensk eller annan nordbo torde ha hetat Jimmie före 1800-talet. Du hade namnsdag i knappt fem år, men det har du inte längre. Vilka människor vill du skydda?\n\nDin mamma och pappa ville väl ge dig en klang av det stora språket och drömmar om en värld långt bort från sockenkyrkan i Ivetofta. Ni flyttade över landskapsgränsen och kom till Sölvesborg i Blekinge. Den platsen är inte större än en bakterie på världskartan.\n\nDu bär mellannamnet Per och det gör även jag och min yngste son och min morfar, men du eller dina föräldrar valde Jimmie som tilltal. Det klingar mera amerikanskt och vilda västern.\n\nFramtiden borde luta sig över alla barn och lova att de skall få ett gott liv, men så blir det sällan. Hat och ondska slår läger och reser sina tält överallt på jorden medan vakterna och gevärspiporna sover med ett öga öppet.\n\nNär barnen skall begrava sina drömmar står de vuxna människorna redan beredda med spadarna.\n\nMännen och kvinnorna i Sveriges inland arbetade på bruket, i stålverket och vid sågen. Skogen, jorden och berget var era näringar. Navelsträngen till era anmödrar klipptes aldrig. Ni hade sockenskolan, dansbanan, lanthandeln, smeden och hästen vid plogen och timmerbördan.\n\nNu är många av er utan arbete och framtidstro. Bygden avfolkas och ni möter främlingar från Irak, Somalia, Syrien och Afghanistan på era gator och torg. Det sägs att de lever på bidrag och att de hotar att ta de fåtaliga arbetsplatserna i bygden från er.\n\nDå föds rädslan, vreden och till och med hatet som ryms i barnets öga, men som också har kraften att stråla genom rymden, krypa, ila och stillna som ett fruset vatten till is i bäckfåran och älven.\n\nDet är så lätt och behändigt att lära sig alla stämmor i vreden, oron och övergivenheten i den nationella kören. Du lyfter taktpinnen och dirigerar bastuban, förstafiolen, harpan, triangeln och piccolaflöjten. Du övertar ett redan givet partitur som flyttats från det ena riket till det andra på jorden.\n\nDu drar nytta av människans utsatthet och sorg över livet, men vad tillför du i glädje, lust och kärlek?\n\nMusiken och sången är världens främsta låssmed och du väljer att stänga i stället för att öppna hjärtat. Furstar, envåldshärskare och despoter kan rita gränser på kartan med sitt blod. De hittar martyrer och ställföreträdande bödlar med förbundna ögon.\n\nEn frisk njure kan flyttas från en indisk tiggare till en amerikansk miljardär i kroppslig nöd. Det är möjligt att köpa hälsa i många fall, men inte sann kärlek och omtanke.\n\nDesperata människor säljer sina livsviktiga organ på en marknad som de rika härskar över.\n\nVet du att det varit fred bland människorna på jorden i högst arton dagar sedan den 7 maj 1945? Sextionio år av osämja, terror och förödande vapenmakt. Kriget är människans största nederlag sedan tidernas begynnelse.\n\nIngen människa bestämmer var och när hon skall födas och vem som skall vara hennes fader och moder. Det är tre humanistiska axiom som ingen Nobelpristagare i världen kan ändra på.\n\nDu har inte bidragit med det minsta lilla och inte lyft ett finger för att födas i ett av världens mest privilegierade länder.\n\nIngen människa kan svälta sig till döds i vårt land, om hon inte själv bestämmer så genom sjukdom. Alla medborgare har rent vatten att dricka.\n\nSverige har inte befunnit sig i krig sedan 1814.\n\nI går talade jag inför alla eleverna på Västerskolan i Hässleholm. Jag hade inte mött dem tidigare. En av pojkarna svarade inte med ett enda ord när jag tilltalade och ställde en fråga till honom.\n\nDå sade en av klasskamraterna: Han kan inte tala svenska och han har bott i Sverige i en vecka. Han kommer från Palestina.\n\nJag bad pojken skriva sitt namn på tavlan och det gjorde han. Jag behövde inte fråga, ty jag tänkte att hans föräldrar flytt med honom och hans syskon från kriget mellan Israel och Palestina. Plötsligt krympte världen till ett par ögon i pojkens ansikte.\n\nMin mormors bror hette Emil. Han emigrerade till Amerika när han var tjugoett år. Det rådde inte krig i Sverige. Han lyckades i det stora landet i väster och blev sedermera husmäklare i trakten av Los Angeles.\n\nFler än en miljon svenskar lämnade landet och sökte lyckan långt bort och de flesta blev väl mottagna och erbjöds till och med pengar och mark för att bygga sina hem och påbörja det nya livet. Det var en tredjedel av Sveriges befolkning. Chicago var Sveriges tredje största stad 1925.\n\nJag ber dig att tänka i den motsatta riktningen av denna emigration och ström av människor. Låt lika många syrier, afghaner, somalier, irakier och palestinier komma till Sverige i dag.\n\nDen stora och avgörande skillnaden är den att de kommer från krig och terror, men det gjorde inte dåtidens svenskar. Med ett litet krasst ordval påstår jag att den tidens svenskar var ett säreget lycksökande folk som lämnade fosterlandet.\n\nDu har sagt och skrivit att det bästa vore om människor som flyr krigen runtom i världen, finge hjälp och skydd så nära sina hemländer som möjligt.\n\nSkulle du ha tänkt detsamma om judarna och romerna i de tyska koncentrationslägren? Borde inte Sverige ha tagit emot de vita bussarna med krigets offer?\n\nHandlade Raoul Wallenberg och Folke Bernadotte fel i den stund de såg till att barn, kvinnor och män fick möjlighet att ta sig bort från kriget och terrorn?\n\nBorde vi inte ha tagit emot de danska, norska, polska och ungerska judarna som flydde för sina liv undan de tyska nazisterna?\n\nI slutet av 1950-talet och femton år framöver behövde Kockums Mekaniska Verkstäder och det stora varvet i Malmö arbetskraft. Italienare, greker och jugoslaver rekryterades från sina hemländer. De fick arbete på stora företag som Addo och Malmö Yllefabrik.\n\nDetsamma skedde på Götaverken och Eriksberg i Göteborg. Så var det också på Volvoverken i Olofström inte så långtifrån där din familj bodde när du gick i skolan i Sölvesborg. Det fanns arbetstillfällen och en ljus tro på framtiden.\n\nRädslan, oron, vreden och hatet inför främlingar på orten förvandlades till en vals i Folkparken, en amerikansk film på den enda biografen eller delade villkor vid masugnen, det löpande bandet och i gruvschakten. Den vassa klingan klöv avstånden mellan människorna till de hanterbara måtten på sågverket.\n\nDe gamla arbetarna på sågverken i Sveriges inland minns ännu det skarpa och skärande ljudet av sågklingan. Nu sitter de i sina stugor och hus och ser för sina inre ögon fosterlandet Sverige som förvandlats. Vad önskar de sig av det som återstår av deras liv?\n\nDet är inte längre så att de kapade längderna av virke ligger i högar för ett jag, ett du eller ett vi. Var och en av oss är även den andra eller de andra.\n\nKärleken eller avståndet till din nästa är mänsklighetens viktigaste fråga och påstående.\n\nDen lille pojken står på tå i din kropp och ni delar ögon och hjärtan. Kärleken har världens största händer och den är en lekplats för barn och klättrar på stegar av skratt.\n\nVarje människa existerar i endast ett exemplar och när hon är borta kan hon inte ersättas av någon annan. Inget barn på jorden kan fly och räddas av sin egen kraft. Det gäller i Sverige, Syrien, Kongo-Kinshasa, Palestina, Irak och Israel.\n\nNär du läser detta brev så låt pojken i dig vila emellanåt och dröja vid en rastplats. Läs gärna högt. När du stillnar i eftertanke förstår du att den lille gossen inom dig är din förstfödde son.\n\nVänligen Björn Ranelid",
     "url": "https://www.dn.se/kultur-noje/baste-jimmie-hur-langt-stracker-sig-din-karlek/",
+    "featured": true
+  },
+  {
+    "id": "img-kvallsposten-margareta-2020",
+    "type": "photo",
+    "category": "press",
+    "badge": "Pressklipp · Kvällsposten",
+    "location": "Kvällsposten · Förstasida",
+    "year": "25 dec 2020",
+    "title": "Kvällsposten: Ranelid om sin kärlek till Margareta – »Ovärderlig för mig«",
+    "description": "Förstasidan av Kvällsposten på juldagen fredagen den 25 december 2020, där Björn Ranelid berättar om sin djupa kärlek till hustrun Margareta.",
+    "src": "assets/media/photos/kvallsposten-margareta-2020.jpg",
+    "featured": true
+  },
+  {
+    "id": "img-malmo-airport-wall-of-fame",
+    "type": "photo",
+    "category": "liv",
+    "badge": "Hyllning · Malmö Airport",
+    "location": "Malmö Airport, Sturup",
+    "year": "Skånska profiler",
+    "title": "Björn Ranelid på Malmö Airports Wall of Fame bland skånska profiler",
+    "description": "Porträttet av Björn Ranelid i sällskap med bland andra Birgit Nilsson, Jill Johnson och Dan Olofsson på hyllningsväggen för skånska profiler på Malmö Airport.",
+    "src": "assets/media/photos/malmo-airport-wall-of-fame.jpg",
     "featured": true
   },
   {

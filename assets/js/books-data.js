@@ -7,9 +7,9 @@ window.RANELID_BOOKS = [
   {
     "slug": "barnmorskan-och-angeln",
     "title": "Barnmorskan och ängeln",
-    "year": 2025,
+    "year": 2027,
     "genre": "Roman",
-    "badge": "Aktuell roman",
+    "badge": "Utkommer februari 2027",
     "publisher": "Albert Bonniers Förlag",
     "cover": "assets/media/books/barnmorskan-och-angeln.jpg",
     "featured": true,
