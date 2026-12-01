@@ -100,7 +100,7 @@ window.RANELID_GALLERY_ITEMS = [
     "title": "Björn Ranelid på Idrottsgalan 2009 – Talet i Globen (Årets Ledare)",
     "description": "Björn Ranelids hyllade sju minuter långa tal inför 15 000 personer i Globen och miljonpublik i SVT när han delade ut priset till Årets Ledare på Svenska Idrottsgalan 2009.",
     "videoId": "85514496",
-    "thumbnail": "assets/media/photos/idrottsgalan-2009.png",
+    "thumbnail": "assets/media/photos/idrottsgalan-2009.jpg",
     "url": "https://vimeo.com/85514496",
     "featured": true
   },

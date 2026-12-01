@@ -30,6 +30,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="preload" as="image" href="assets/media/videos/IMG_2951_poster.jpg" fetchpriority="high">
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased selection:bg-dusk-peach selection:text-burnt-umber pb-20 md:pb-0">
 
@@ -304,7 +305,7 @@
       });
     }
 
-    function renderCard(item) {
+    function renderCard(item, idx = 0) {
       const isVideo = item.type === 'local-video' || item.type === 'youtube' || item.type === 'vimeo';
       const isAudio = item.type === 'audio-link';
       const isArticle = item.type === 'article';
@@ -353,7 +354,7 @@
       } else {
         mediaPreviewHtml = `
           <div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
-            <img src="${thumbSrc}" alt="${item.title.replace(/"/g, '&quot;')}" loading="lazy"
+            <img src="${thumbSrc}" alt="${item.title.replace(/"/g, '&quot;')}" loading="${idx < 3 ? 'eager' : 'lazy'}"${idx === 0 ? ' fetchpriority="high"' : ''} decoding="async"
                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
             ${isVideo ? `
               <div class="absolute inset-0 bg-burnt-umber/25 group-hover:bg-burnt-umber/15 transition-colors flex items-center justify-center">

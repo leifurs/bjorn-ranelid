@@ -30,6 +30,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="preload" as="image" href="assets/media/books/barnmorskan-och-angeln.jpg" fetchpriority="high">
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased selection:bg-dusk-peach selection:text-burnt-umber pb-20 md:pb-0">
 
@@ -266,7 +267,7 @@
       });
     }
 
-    function renderBookCard(book) {
+    function renderBookCard(book, idx = 0) {
       const snippet = (book.firstPageText || '')
         .replace(/^[^\n]+\n\n/, '')
         .replace(/\n+/g, ' ')
@@ -276,7 +277,7 @@
         <article data-slug="${book.slug}" class="cursor-pointer bg-surface-container-lowest border border-parchment-border rounded-xl p-space-sm flex flex-col justify-between shadow-[0_6px_20px_-6px_rgba(46,28,20,0.06)] hover:shadow-[0_16px_32px_-8px_rgba(46,28,20,0.16)] hover:-translate-y-1 transition-all group">
           <div>
             <div class="w-full aspect-[3/4] bg-vellum-glow rounded-lg overflow-hidden mb-space-sm relative shadow-sm flex items-center justify-center p-2">
-              <img src="${book.cover}" alt="${book.title.replace(/"/g, '&quot;')}" loading="lazy"
+              <img src="${book.cover}" alt="${book.title.replace(/"/g, '&quot;')}" loading="${idx < 4 ? 'eager' : 'lazy'}"${idx === 0 ? ' fetchpriority="high"' : ''} decoding="async"
                    class="max-h-full max-w-full object-contain rounded shadow-[0_6px_18px_rgba(46,28,20,0.18)] group-hover:scale-[1.03] transition-transform duration-300" />
               <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full ${book.highlight ? 'bg-primary text-on-primary' : 'bg-burnt-umber/85 text-warm-linen'} font-label-uppercase text-[10px] uppercase tracking-wider shadow">
                 ${book.badge || book.year}
