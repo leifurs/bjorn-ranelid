@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.first-page-dropcap::first-letter {
+  font-family: "Playfair Display", serif;
+  font-size: 3.1rem;
+  line-height: 0.85;
+  float: left;
+  padding-right: 0.5rem;
+  padding-top: 0.15rem;
+  color: #a53a00;
+  font-weight: 700;
+}
