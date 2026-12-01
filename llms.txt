@@ -1,0 +1,24 @@
+# Björn Ranelid – Officiell hemsida
+
+> Officiell webbplats för den svenske författaren, estradören och vigselförrättaren Björn Ranelid (född 1949 i Malmö). Innehåller komplett bibliografi sedan debuten 1983, kommande evenemang, bokningsinformation samt ett kurerat bild-, text- och videoarkiv.
+
+Björn Ranelid debuterade 1983 med *Den överlevande trädgårdsmästaren* och har givit ut 48 böcker, däribland Augustprisvinnaren *Synden* (1994), *Låt solen lysa över alla barn* (2024), *Människan är ett mirakel* (2025, tillsammans med professor Ulf Danielsson) samt den kommande romanen *Barnmorskan och ängeln* (utkommer i februari 2027 på Albert Bonniers Förlag).
+
+## Huvudsidor
+
+- [Startsida](https://bjornranelid.se/): Presentation av Björn Ranelid, SVT-dokumentären *Människan och Ordet*, biografi, utvalda böcker, kommande evenemang och bokning.
+- [Böcker & Verk](https://bjornranelid.se/bocker): Komplett bokkatalog (1983–2027) med 48 verk, bokomslag och första sidans text ur varje bok.
+- [Galleri & Mediasamling](https://bjornranelid.se/galleri): Kurerat arkiv med nära 150 objekt – egna videoklipp, foton från Kivik, Österlen och Malmö, TV- och radioframträdanden, nekrologer och pressklipp.
+
+## Direktlänkar på startsidan
+
+- [Livsverket & Biografi](https://bjornranelid.se/#livsverket): Översikt över Björn Ranelids författarskap, utmärkelser och gärning.
+- [Kommande evenemang & Kalender](https://bjornranelid.se/#bokning-kalender): Aktuella föreläsningar, framträdanden och signeringar.
+- [Boka Björn Ranelid](https://bjornranelid.se/#boka-direkt): Kontakt och förfrågningar för föreläsningar, kåserier, signeringar och borgerliga vigslar.
+
+## Kontakt & Bokning
+
+- E-post: bjorn@ranelid.se
+- Telefon: +46 73-650 09 34
+- Webbplats: https://bjornranelid.se/
+- Sitemap: https://bjornranelid.se/sitemap.xml
