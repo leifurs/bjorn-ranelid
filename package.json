@@ -2,7 +2,8 @@
   "name": "bjorn-ranelid-web",
   "private": true,
   "scripts": {
-    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css --minify"
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css --minify",
+    "deploy": "powershell -ExecutionPolicy Bypass -File scripts/deploy-ftps.ps1"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.17"

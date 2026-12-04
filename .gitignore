@@ -1,6 +1,8 @@
 resources/
 .netlify/
 node_modules/
+.env
+.env.*
 firebase-debug.log
 .DS_Store
 Thumbs.db
