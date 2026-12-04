@@ -159,7 +159,7 @@
 
           <!-- Right: "Första sidans text" -->
           <div class="md:col-span-8">
-            <span class="font-label-uppercase text-[11px] uppercase tracking-[0.2em] text-primary block mb-1">Första sidans text · Inledningsutdrag</span>
+            <span id="book-modal-eyebrow" class="font-label-uppercase text-[11px] uppercase tracking-[0.2em] text-primary block mb-1">Första sidans text · Inledningsutdrag</span>
             <h2 id="book-modal-title" class="font-headline-lg text-[26px] md:text-[32px] text-burnt-umber font-bold leading-tight mb-space-md"></h2>
             <div class="w-14 h-0.5 bg-sunlit-ochre mb-space-md"></div>
             <div id="book-modal-excerpt" class="bg-vellum-glow/75 border border-parchment-border rounded-xl p-space-md md:p-6 font-body-lg text-[16px] md:text-[17.5px] text-burnt-umber leading-relaxed space-y-4 shadow-inner">
@@ -270,10 +270,10 @@
     const SPOTIFY_ICON_SVG = `<svg class="w-4 h-4 shrink-0 text-[#1DB954]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>`;
 
     function renderBookCard(book, idx = 0) {
-      const snippet = (book.firstPageText || '')
+      const rawSnippet = (book.firstPageText || '')
         .replace(/^[^\n]+\n\n/, '')
-        .replace(/\n+/g, ' ')
-        .slice(0, 145) + '…';
+        .replace(/\n+/g, ' ');
+      const snippet = rawSnippet.length > 145 ? rawSnippet.slice(0, 145) + '…' : rawSnippet;
 
       const spotifyLinkHtml = book.spotifyUrl ? `
         <a href="${book.spotifyUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"
@@ -309,8 +309,8 @@
             ${spotifyLinkHtml}
             <div class="pt-space-sm mt-2 border-t border-parchment-border/60 flex items-center justify-between">
               <span class="inline-flex items-center gap-1 font-label-uppercase text-[11px] uppercase text-primary font-bold">
-                <span class="material-symbols-outlined text-[16px]">menu_book</span>
-                <span>Läs första sidan</span>
+                <span class="material-symbols-outlined text-[16px]">${book.cardActionIcon || 'menu_book'}</span>
+                <span>${book.cardActionLabel || 'Läs första sidan'}</span>
               </span>
               <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
             </div>
@@ -379,6 +379,7 @@
     const modalBadge = document.getElementById('book-modal-badge');
     const modalMeta = document.getElementById('book-modal-meta');
     const modalCover = document.getElementById('book-modal-cover');
+    const modalEyebrow = document.getElementById('book-modal-eyebrow');
     const modalTitle = document.getElementById('book-modal-title');
     const modalExcerpt = document.getElementById('book-modal-excerpt');
     const modalLinks = document.getElementById('book-modal-links');
@@ -395,6 +396,7 @@
       modalMeta.textContent = `${book.publisher || 'Albert Bonniers Förlag'} · Utgiven ${book.year}`;
       modalCover.src = book.cover;
       modalCover.alt = book.title;
+      modalEyebrow.textContent = book.modalEyebrow || 'Första sidans text · Inledningsutdrag';
       modalTitle.textContent = book.title;
 
       const paragraphs = (book.firstPageText || '')
@@ -415,8 +417,7 @@
           <span class="material-symbols-outlined text-[14px] opacity-80">open_in_new</span>
         </a>
       ` : '';
-      modalLinks.innerHTML = `
-        ${spotifyModalLink}
+      const bookstoreLinks = book.hideBookstoreLinks ? '' : `
         <div class="flex gap-2 w-full">
           <a href="https://www.adlibris.com/se/sok?q=${q}" target="_blank" rel="noopener noreferrer"
              class="flex-1 py-2.5 px-3 bg-primary hover:bg-deep-bordeaux text-on-primary font-label-uppercase text-[11px] uppercase text-center rounded-lg transition-all flex items-center justify-center gap-1.5">
@@ -430,6 +431,7 @@
           </a>
         </div>
       `;
+      modalLinks.innerHTML = `${spotifyModalLink}${bookstoreLinks}`;
 
       modal.classList.remove('hidden');
       document.body.style.overflow = 'hidden';

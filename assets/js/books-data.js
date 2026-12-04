@@ -111,7 +111,11 @@ window.RANELID_BOOKS = [
     "featured": false,
     "highlight": false,
     "spotifyUrl": "https://open.spotify.com/show/1dVMRU64zGXf1qlyxN7E0z",
-    "firstPageText": "Tretton – En novellettsamling av Björn Ranelid, skriven som en hyllning till fotbollens dramatik, drömmarna och Stryktipsets klassiska kupong."
+    "cardActionLabel": "Om samlingen",
+    "cardActionIcon": "headphones",
+    "modalEyebrow": "Novellettsamling · Inläst på Spotify",
+    "hideBookstoreLinks": true,
+    "firstPageText": "Tretton – En novellettsamling av Björn Ranelid, skriven som en hyllning till fotbollens dramatik, drömmarna och Stryktipsets klassiska kupong.\n\nSamtliga tretton novelletter är inlästa av Björn Ranelid själv och finns att lyssna på direkt via Spotify."
   },
   {
     "slug": "bill-nilssons-sista-vita-skjorta",
