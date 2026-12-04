@@ -110,6 +110,7 @@ window.RANELID_BOOKS = [
     "cover": "assets/media/books/tretton.jpg",
     "featured": false,
     "highlight": false,
+    "spotifyUrl": "https://open.spotify.com/show/1dVMRU64zGXf1qlyxN7E0z",
     "firstPageText": "Tretton – En novellettsamling av Björn Ranelid, skriven som en hyllning till fotbollens dramatik, drömmarna och Stryktipsets klassiska kupong."
   },
   {

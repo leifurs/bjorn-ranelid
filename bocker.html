@@ -154,7 +154,7 @@
             <div class="w-48 sm:w-56 md:w-full rounded-lg overflow-hidden shadow-[0_16px_36px_-8px_rgba(46,28,20,0.25)] border border-parchment-border bg-vellum-glow">
               <img id="book-modal-cover" src="" alt="" class="w-full h-auto object-contain" />
             </div>
-            <div id="book-modal-links" class="flex gap-2 w-full pt-1"></div>
+            <div id="book-modal-links" class="flex flex-col gap-2 w-full pt-1"></div>
           </div>
 
           <!-- Right: "Första sidans text" -->
@@ -267,11 +267,22 @@
       });
     }
 
+    const SPOTIFY_ICON_SVG = `<svg class="w-4 h-4 shrink-0 text-[#1DB954]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>`;
+
     function renderBookCard(book, idx = 0) {
       const snippet = (book.firstPageText || '')
         .replace(/^[^\n]+\n\n/, '')
         .replace(/\n+/g, ' ')
         .slice(0, 145) + '…';
+
+      const spotifyLinkHtml = book.spotifyUrl ? `
+        <a href="${book.spotifyUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"
+           class="mt-3 w-full py-2 px-3 rounded-lg bg-[#191414] hover:bg-burnt-umber text-white font-label-uppercase text-[11px] uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-sm">
+          ${SPOTIFY_ICON_SVG}
+          <span>Lyssna på Spotify</span>
+          <span class="material-symbols-outlined text-[14px] opacity-80">open_in_new</span>
+        </a>
+      ` : '';
 
       return `
         <article data-slug="${book.slug}" class="cursor-pointer bg-surface-container-lowest border border-parchment-border rounded-xl p-space-sm flex flex-col justify-between shadow-[0_6px_20px_-6px_rgba(46,28,20,0.06)] hover:shadow-[0_16px_32px_-8px_rgba(46,28,20,0.16)] hover:-translate-y-1 transition-all group">
@@ -294,12 +305,15 @@
               »${snippet}«
             </p>
           </div>
-          <div class="pt-space-sm mt-2 border-t border-parchment-border/60 flex items-center justify-between">
-            <span class="inline-flex items-center gap-1 font-label-uppercase text-[11px] uppercase text-primary font-bold">
-              <span class="material-symbols-outlined text-[16px]">menu_book</span>
-              <span>Läs första sidan</span>
-            </span>
-            <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          <div>
+            ${spotifyLinkHtml}
+            <div class="pt-space-sm mt-2 border-t border-parchment-border/60 flex items-center justify-between">
+              <span class="inline-flex items-center gap-1 font-label-uppercase text-[11px] uppercase text-primary font-bold">
+                <span class="material-symbols-outlined text-[16px]">menu_book</span>
+                <span>Läs första sidan</span>
+              </span>
+              <span class="material-symbols-outlined text-[16px] text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+            </div>
           </div>
         </article>
       `;
@@ -393,17 +407,28 @@
       `).join('');
 
       const q = encodeURIComponent(`${book.title} Björn Ranelid`);
+      const spotifyModalLink = book.spotifyUrl ? `
+        <a href="${book.spotifyUrl}" target="_blank" rel="noopener noreferrer"
+           class="w-full py-2.5 px-3 bg-[#191414] hover:bg-burnt-umber text-white font-label-uppercase text-[11px] uppercase tracking-wider text-center rounded-lg transition-all flex items-center justify-center gap-2 shadow-sm">
+          ${SPOTIFY_ICON_SVG}
+          <span>Lyssna på Spotify</span>
+          <span class="material-symbols-outlined text-[14px] opacity-80">open_in_new</span>
+        </a>
+      ` : '';
       modalLinks.innerHTML = `
-        <a href="https://www.adlibris.com/se/sok?q=${q}" target="_blank" rel="noopener noreferrer"
-           class="flex-1 py-2.5 px-3 bg-primary hover:bg-deep-bordeaux text-on-primary font-label-uppercase text-[11px] uppercase text-center rounded-lg transition-all flex items-center justify-center gap-1.5">
-          <span class="material-symbols-outlined text-[15px]">shopping_bag</span>
-          <span>Adlibris</span>
-        </a>
-        <a href="https://www.bokus.com/cgi-bin/product_search.cgi?search_word=${q}" target="_blank" rel="noopener noreferrer"
-           class="flex-1 py-2.5 px-3 bg-surface-container hover:bg-surface-container-high text-burnt-umber border border-parchment-border font-label-uppercase text-[11px] uppercase text-center rounded-lg transition-all flex items-center justify-center gap-1.5">
-          <span>Bokus</span>
-          <span class="material-symbols-outlined text-[14px]">open_in_new</span>
-        </a>
+        ${spotifyModalLink}
+        <div class="flex gap-2 w-full">
+          <a href="https://www.adlibris.com/se/sok?q=${q}" target="_blank" rel="noopener noreferrer"
+             class="flex-1 py-2.5 px-3 bg-primary hover:bg-deep-bordeaux text-on-primary font-label-uppercase text-[11px] uppercase text-center rounded-lg transition-all flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">shopping_bag</span>
+            <span>Adlibris</span>
+          </a>
+          <a href="https://www.bokus.com/cgi-bin/product_search.cgi?search_word=${q}" target="_blank" rel="noopener noreferrer"
+             class="flex-1 py-2.5 px-3 bg-surface-container hover:bg-surface-container-high text-burnt-umber border border-parchment-border font-label-uppercase text-[11px] uppercase text-center rounded-lg transition-all flex items-center justify-center gap-1.5">
+            <span>Bokus</span>
+            <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+          </a>
+        </div>
       `;
 
       modal.classList.remove('hidden');
