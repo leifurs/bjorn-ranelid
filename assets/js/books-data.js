@@ -139,6 +139,7 @@ window.RANELID_BOOKS = [
     "cover": "assets/media/books/fantastiska-kvinnor-i-vattentornet.jpg",
     "featured": false,
     "highlight": false,
+    "spotifyUrl": "https://open.spotify.com/show/0gfvAFkaipwJvVDvhTVlhy",
     "firstPageText": "NATTVIOL, GULLVIVA OCH JOHANNESNYCKEL var fridlysta i Sverige, men inte barnen. En man förgrep sig på Ingrid Anker när hon var sex år. Hon flög ofta och kom nära solen, men en dag svedde hon sina vingar så att svarta flagor föll i sorg till jorden.\n\nIngrid hade röd rosett i sitt mörka lockiga hår, vita knästrumpor och ljusblå sommarklänning, men ondskan var färgblind och förnekade solen och skydde vackert väder. Ondskan stod ständigt på tå och klättrade på stegar för att nå högt bland människorna, men framför allt hade den långa armar och försökte få grepp om hela världen.\n\nIngrid hade fått en ny cykel i present av sina föräldrar. Hon var så lycklig när hon rullade runt vattentornet varv efter varv. Glädjen blänkte i ekrarna. Pappa Preben hade sänkt sadeln, så att flickan nådde ner till pedalerna. Navet i hjulet var den lilla familjen Anker som bodde i en av nödbostäderna på Kirseberg i Malmö.\n\nPreben Anker bar cykeln upp till lägenheten på fjärde våningen i vattentornet när det var kväll, eftersom han befarade att den kunde bli stulen. Stadsdelen där de bodde var med all rätt illa beryktad. Tjuvar, dagdrivare, suputer och ljusskygga individer hade sina tillhåll i Östergård, Gula faran och Tjyvahålan."
   },
   {
@@ -199,6 +200,7 @@ window.RANELID_BOOKS = [
     "cover": "assets/media/books/tyst-i-klassen.jpg",
     "featured": false,
     "highlight": false,
+    "spotifyUrl": "https://open.spotify.com/show/43YtSDENrsdJVAU0VFK4zm",
     "firstPageText": "När ett barn mördas lyfter modern ut sitt öga och säger att hon sett tillräckligt av världen. Den hand som skriver Karin Liljas livshistoria borde darra en aning innan orden tränger genom fingerblomman, ty språket måste vara särskilt för en människa som levt nästan hundra år i krig utan annat vapen än sitt hjärta.\n\nÅldrandet är en tjuv, men det kommer inte åt den oslipade diamanten som är Karin Liljas barndom i en gammal kropp. Det är min uppgift att slipa denna ädelsten under rinnande vatten, så att alla fasetterna framträder i dagsljuset, men den bör också kunna överlista mörkret och lysa som ett mirakel, utan ljud och fullkomligt orörlig, en sol i miniatyr som jag hämtar ner från himlen.\n\nMed diamantstoftet som blir kvar när jag slipar ska jag polera en spegel där Karin Lilja framstår i helfigur med en krans av sju barn och en make från mörkret och helvetet.\n\nKarin Liljas hjärta hade plats för sex söner och en dotter som kom till genom jungfrufödsel. Ända tills hon var åttiosju år trampade hon sin penselmålade cykel i rött på väg mot evigheten. Barnen avlöste varandra på pakethållaren. Hon visslade, sjöng och skrattade även i motvind."
   },
   {
