@@ -100,7 +100,7 @@ window.RANELID_GALLERY_ITEMS = [
     "title": "Stjärnorna på slottet (2009) – Björn Ranelids dag (Avsnitt 2 av 5)",
     "description": "Hela avsnittet av Björn Ranelids dag i SVT:s Stjärnorna på slottet 2009 tillsammans med Siw Malmkvist, Meg Westergren, Kjell Bergqvist och Tommy Körberg. »Vi hade roligt tillsammans och vi bråkade inte en sekund. Jag är tacksam över att jag fick vara med.«",
     "videoId": "a6L6SXwHOYM",
-    "thumbnail": "https://i.ytimg.com/vi/a6L6SXwHOYM/hqdefault.jpg",
+    "thumbnail": "assets/media/photos/stjarnorna-pa-slottet-2009.jpg",
     "url": "https://youtu.be/a6L6SXwHOYM",
     "featured": true
   },
