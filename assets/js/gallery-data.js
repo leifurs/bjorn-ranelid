@@ -306,6 +306,22 @@ window.RANELID_GALLERY_ITEMS = [
     "url": "https://sverigesradio.se/sida/avsnitt/456339?programid=4418"
   },
   {
+    "id": "art-dn-ranelid-ulf-danielsson-2025",
+    "type": "article",
+    "category": "press",
+    "badge": "Intervju · Dagens Nyheter",
+    "location": "Dagens Nyheter · Kultur",
+    "year": "19 sep 2025",
+    "quote": "»Ulf Danielsson sågade Björn Ranelids idéer som pseudovetenskap. Trots det ledde ett oväntat möte till den gemensamma boken Människan är ett mirakel.«",
+    "sourceLabel": "Dagens Nyheter Kultur · Läs artikeln på DN.se",
+    "urlLabel": "Läs hela artikeln på DN.se",
+    "title": "Oväntad vänskap när Björn Ranelid och Ulf Danielsson svarar på livets stora frågor",
+    "description": "Reportage och dubbelintervju i Dagens Nyheter om den oväntade vänskapen mellan författaren Björn Ranelid och fysikprofessorn Ulf Danielsson – och deras gemensamma bok Människan är ett mirakel.",
+    "story": "I ett uppmärksammat kulturreportage i Dagens Nyheter (19 september 2025) möts författaren Björn Ranelid och professorn i teoretisk fysik Ulf Danielsson för att berätta om den oväntade vänskapen som växte fram efter SVT-programmet 30 minuter.\n\nDet som först såg ut som en skarp motsättning mellan poesi och naturvetenskap utvecklades till långa samtal om livets stora frågor, universum, kärleken och tilliten – samtal som mynnade ut i deras gemensamma bok »Människan är ett mirakel« (Fri Tanke, 2025).\n\nKlicka på knappen nedan för att läsa hela artikeln hos Dagens Nyheter.",
+    "url": "https://www.dn.se/kultur/ovantad-vanskap-nar-bjorn-ranelid-och-ulf-danielsson-svarar-pa-livets-stora-fragor/",
+    "featured": true
+  },
+  {
     "id": "art-nekrolog-bo-larsson",
     "type": "article",
     "category": "fotboll",
