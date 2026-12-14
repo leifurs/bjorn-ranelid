@@ -255,6 +255,45 @@ window.RANELID_GALLERY_ITEMS = [
     "embedUrl": "https://www.facebook.com/100044187198400/posts/1693151288834428/"
   },
   {
+    "id": "yt-mih-medlemskvall",
+    "type": "youtube",
+    "category": "media",
+    "badge": "Föreläsning · MiH Helsingborg",
+    "location": "Helsingborg",
+    "year": "Framträdande",
+    "title": "Medlemskväll MiH med Björn Ranelid",
+    "description": "Björn Ranelid på scen under medlemskväll hos Marknadsföreningen i Helsingborg (MiH).",
+    "videoId": "cK_23Q-N64c",
+    "thumbnail": "https://i.ytimg.com/vi/cK_23Q-N64c/hqdefault.jpg",
+    "url": "https://youtu.be/cK_23Q-N64c"
+  },
+  {
+    "id": "yt-malou-en-svensk-tiger",
+    "type": "youtube",
+    "category": "media",
+    "badge": "TV4 · Malou Efter tio",
+    "location": "TV4",
+    "year": "Intervju",
+    "title": "Björn Ranelid om sin tatuering »En svensk tiger« – Malou Efter tio (TV4)",
+    "description": "Björn Ranelid gästar Malou Efter tio i TV4 och berättar om betydelsen bakom sin tatuering »En svensk tiger«.",
+    "videoId": "TI6zPHCKSeQ",
+    "thumbnail": "https://i.ytimg.com/vi/TI6zPHCKSeQ/hqdefault.jpg",
+    "url": "https://youtu.be/TI6zPHCKSeQ"
+  },
+  {
+    "id": "yt-bravo-torsten",
+    "type": "youtube",
+    "category": "media",
+    "badge": "TV-klipp · Klassiker",
+    "location": "Sverige",
+    "year": "TV-arkiv",
+    "title": "Björn Ranelid: »Bravo Torsten! Lysande sjungit!«",
+    "description": "Det uppmärksammade och uppskattade TV-ögonblicket med Björn Ranelids hyllning till Torsten Flinck.",
+    "videoId": "BWCqu9mRVsY",
+    "thumbnail": "https://i.ytimg.com/vi/BWCqu9mRVsY/hqdefault.jpg",
+    "url": "https://youtu.be/BWCqu9mRVsY"
+  },
+  {
     "id": "yt-yvette-eklund-if-i-bought-you-a-car",
     "type": "youtube",
     "category": "media",
