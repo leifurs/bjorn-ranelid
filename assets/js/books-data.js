@@ -1,5 +1,5 @@
 /**
- * Björn Ranelid – Komplett Bok- och Verkskatalog (45 verk + internationella utgåvor)
+ * Björn Ranelid – Komplett Bok- och Verkskatalog (49 verk + internationella utgåvor)
  * Innehåller högupplösta bokomslag samt "Första sidans text" (inledningsutdrag) för varje bok.
  */
 
