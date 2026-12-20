@@ -17,19 +17,6 @@ window.RANELID_GALLERY_ITEMS = [
     "featured": true
   },
   {
-    "id": "vid-arbetsrum",
-    "type": "local-video",
-    "category": "konst",
-    "badge": "Eget videoklipp · Hemmet",
-    "location": "Arbetsrummet & Galleriet",
-    "year": "Arkiv",
-    "title": "I författarens galleri och bokrum",
-    "description": "Björn Ranelid omgiven av målningar, skulpturer och bokaffischer från ett fyrtioårigt författarskap.",
-    "src": "assets/media/videos/IMG_2959.mp4",
-    "poster": "assets/media/videos/IMG_2959_poster.jpg",
-    "featured": true
-  },
-  {
     "id": "vid-konstsamling",
     "type": "local-video",
     "category": "liv",
